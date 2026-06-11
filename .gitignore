@@ -1,0 +1,8 @@
+node_modules/
+*.db
+*.sqlite
+.env
+.env.local
+dist/
+*.js
+!server.js
